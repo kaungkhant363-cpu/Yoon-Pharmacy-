@@ -1,0 +1,6 @@
+{
+  "name": "Yoon Pharmacy POS",
+  "description": "Wholesale pharmacy POS, FEFO batch expiry tracking, moving weighted average cost engine, auto 5-MMK pricing, credit ledger, and CSV inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
